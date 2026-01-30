@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Al Tawfiq Store</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<script defer src="assets/js/app.js"></script>
+</head>
+
+<body class="light">
+
+<header class="main-header">
+    <h1 class="store-title">Al Tawfiq</h1>
+
+    <div class="social-icons">
+        <img src="assets/icons/facebook.svg" alt="Facebook">
+        <img src="assets/icons/instagram.svg" alt="Instagram">
+        <img src="assets/icons/tiktok.svg" alt="TikTok">
+        <img src="assets/icons/whatsapp.svg" alt="WhatsApp">
+    </div>
+
+    <button id="themeToggle" class="theme-toggle">
+        <img src="assets/icons/theme-toggle.svg" alt="Toggle Theme">
+    </button>
+</header>
+
+<section class="products-section" id="productList">
+    <h2>Products</h2>
+
+    <div class="product-grid">
+        <!-- Products load dynamically with JavaScript -->
+    </div>
+</section>
+
+<button id="floatingCart" class="floating-cart">
+    <img src="assets/icons/cart.svg" alt="Cart">
+    <span id="cartCount">0</span>
+    <span id="cartTotal">$0.00</span>
+</button>
+
+<div class="cart-modal" id="cartModal">
+    <div class="cart-content">
+        <button id="closeCart" class="close-btn">×</button>
+        <h2>Your Cart</h2>
+        <div id="cartItems"></div>
+
+        <button id="placeOrderBtn" class="place-order">Place Order</button>
+    </div>
+</div>
+
+<?php include "place-order.php"; ?>
+
+<footer class="main-footer">
+    <div class="footer-content">
+        <img src="assets/icons/facebook.svg">
+        <img src="assets/icons/instagram.svg">
+        <img src="assets/icons/tiktok.svg">
+        <img src="assets/icons/whatsapp.svg">
+        <p>© 2026 – Al Tawfiq</p>
+    </div>
+</footer>
+
+</body>
+</html>
